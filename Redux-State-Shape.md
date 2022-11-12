@@ -1,3 +1,4 @@
+```json
 {
   "spotState": {
     "allSpots": {
@@ -87,3 +88,4 @@
         }
     }
 }
+```
