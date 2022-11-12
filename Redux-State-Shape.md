@@ -1,7 +1,7 @@
 {
-  spotState: {
-    allSpots: {
-        1: {
+  "spotState": {
+    "allSpots": {
+        "1": {
           "id": 1,
           "ownerId": 1,
           "address": "123 Disney Lane",
@@ -19,7 +19,7 @@
           "previewImage": "image url"
         }
     },
-    singleSpot: {
+    "singleSpot": {
         "id": 1,
         "ownerId": 1,
         "address": "123 Disney Lane",
@@ -54,8 +54,8 @@
             }
         }
     },
-    reviewState: {
-        1: {
+    "reviewState": {
+        "1": {
           "id": 1,
           "userId": 1,
           "spotId": 1,
@@ -76,14 +76,14 @@
           ],
         }
     },
-    session: {
-        user: {
-            email:"demo@user.io",
-            firstName: "Jennifer",
-            id: 1,
-            lastName: "Smith",
-            token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7ImlkIjoxLCJ1c2VybmFtZSI6IkRlbW8tbGl0aW9uIiwiZW1haWwiOiJkZW1vQHVzZXIuaW8ifSwiaWF0IjoxNjY4MjE1OTI1LCJleHAiOjE2Njg4MjA3MjV9.t4RAB2Szgt1hOvzXKjOqnp8FTmmNnInYkyzMNnI03BI",
-            username: "Demo-lition"
+    "session": {
+        "user": {
+            "email":"demo@user.io",
+            "firstName": "Jennifer",
+            "id": 1,
+            "lastName": "Smith",
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7ImlkIjoxLCJ1c2VybmFtZSI6IkRlbW8tbGl0aW9uIiwiZW1haWwiOiJkZW1vQHVzZXIuaW8ifSwiaWF0IjoxNjY4MjE1OTI1LCJleHAiOjE2Njg4MjA3MjV9.t4RAB2Szgt1hOvzXKjOqnp8FTmmNnInYkyzMNnI03BI",
+            "username": "Demo-lition"
         }
     }
-  }
+}
